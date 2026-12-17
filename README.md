@@ -1,12 +1,23 @@
-<p align="center"><img src="banner.svg" alt="Akshaya Kumar Behera, Full Stack and Enterprise Commerce Architect" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Akshaya Kumar Behera, Agentic Commerce and AI/ML Architect" width="100%"></p>
 
 # Hi, I'm Akshaya Kumar Behera 👋
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akshaya--kumar--behera-0A66C2?logo=linkedin)](https://www.linkedin.com/in/akshaya-kumar-behera/) [![Email](https://img.shields.io/badge/Email-meetakshaya82%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:meetakshaya82@gmail.com) ![Profile views](https://komarev.com/ghpvc/?username=AkshayaKumarBehera&label=Profile%20views&color=0e75b6&style=flat)
 
-**Full Stack and Enterprise Commerce Architect** · Java · Angular · SAP Commerce · Agentic commerce
+**Agentic Commerce & AI/ML Architect** · 19+ years in eCommerce · SAP Commerce Cloud · Mirakl marketplaces · SAP CX
 
-I design and build commerce platforms: headless, multi-store and multi-country storefronts and back offices, SAP Commerce Cloud solutions, and the AI shopping agents that work on top of them, with the shopper always confirming what matters.
+I design distributed, cloud-native commerce platforms: headless storefronts, microservices and marketplaces that scale across stores and countries, integrated with 1P and 3P systems, and the AI shopping agents that work on top of them, with the shopper always confirming what matters.
+
+## 🏗️ What I architect
+
+- **eCommerce and marketplaces:** B2C and B2B commerce, SAP Commerce Cloud (Hybris) and OCC, 1P and 3P marketplaces (Mirakl), third-party integration (ERP, CRM, PIM, payments)
+- **Distributed systems:** microservices, CAP trade-offs (consistency, availability, partition tolerance), idempotency, circuit breakers, retries and resilience
+- **Event-driven architecture:** SAGA pattern, orchestration and choreography, asynchronous messaging
+- **Frontend architecture:** headless commerce, micro-frontends, backend for frontend (BFF), SSR
+- **System and enterprise design:** API design (REST, GraphQL), infrastructure design, caching, database scaling, performance, security, high availability
+- **Cloud and DevOps:** AWS, Azure, GCP, Docker, Kubernetes, CI/CD, observability (logs, metrics, tracing)
+- **Languages and frameworks:** Java, Spring Boot, TypeScript, Angular, Python
+- **AI/ML:** model building, LLMs, agentic commerce, Model Context Protocol (MCP)
 
 ## 📌 Featured projects
 
@@ -45,14 +56,6 @@ I design and build commerce platforms: headless, multi-store and multi-country s
   <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=AkshayaKumarBehera&row=1&column=7&margin-w=8&no-frame=true&no-bg=true&theme=flat">
 </picture>
 </p>
-
-## 🛠️ Tech I work with
-
-- **Backend:** Java 21, Spring Boot, Spring Security, GraphQL, REST, Flyway, PostgreSQL
-- **Frontend:** Angular, TypeScript, SSR, SAP Composable Storefront (Spartacus)
-- **Commerce:** SAP Commerce Cloud (Hybris), OCC, B2B and B2C, multi-store and multi-market pricing, tax and fulfilment
-- **AI and agents:** agentic commerce, Model Context Protocol (MCP), OpenAI and LLM gateways
-- **Search and infra:** OpenSearch, Elasticsearch, Docker, GitHub Actions, Testcontainers
 
 ## 🤝 Get in touch
 
