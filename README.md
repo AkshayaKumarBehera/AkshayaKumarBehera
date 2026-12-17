@@ -2,7 +2,7 @@
 
 # Hi, I'm Akshaya Kumar Behera 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-akshaya--kumar--behera-0A66C2?logo=linkedin)](https://www.linkedin.com/in/akshaya-kumar-behera/) [![Email](https://img.shields.io/badge/Email-meetakshaya82%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:meetakshaya82@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-akshaya--kumar--behera-0A66C2?logo=linkedin)](https://www.linkedin.com/in/akshaya-kumar-behera/) [![Email](https://img.shields.io/badge/Email-meetakshaya82%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:meetakshaya82@gmail.com) ![Profile views](https://komarev.com/ghpvc/?username=AkshayaKumarBehera&label=Profile%20views&color=0e75b6&style=flat)
 
 **Full Stack and Enterprise Commerce Architect** · Java · Angular · SAP Commerce · Agentic commerce
 
