@@ -17,6 +17,26 @@ I design and build commerce platforms: headless, multi-store and multi-country s
 | [**omniroute-mcp**](https://github.com/AkshayaKumarBehera/omniroute-mcp) | TypeScript client, CLI and MCP server for the OmniRoute AI gateway. | TypeScript, Node.js, MCP |
 | [**akkiai-streamlit-chatbot**](https://github.com/AkshayaKumarBehera/akkiai-streamlit-chatbot) | Stateful chatbot with login, per-user conversations persisted in PostgreSQL, layered services, Docker Compose and CI. | Python, Streamlit, OpenAI, PostgreSQL |
 
+## 📊 GitHub stats
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AkshayaKumarBehera&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true">
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=AkshayaKumarBehera&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true" height="165">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshayaKumarBehera&layout=compact&langs_count=8&theme=github_dark&hide_border=true">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshayaKumarBehera&layout=compact&langs_count=8&theme=default&hide_border=true" height="165">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AkshayaKumarBehera&theme=github-dark-blue&hide_border=true">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=AkshayaKumarBehera&theme=default&hide_border=true" height="165">
+</picture>
+</p>
+
 ## 🛠️ Tech I work with
 
 - **Backend:** Java 21, Spring Boot, Spring Security, GraphQL, REST, Flyway, PostgreSQL
