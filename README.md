@@ -1,5 +1,7 @@
 # Hi, I'm Akshaya Kumar Behera 👋
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-akshaya--kumar--behera-0A66C2?logo=linkedin)](https://www.linkedin.com/in/akshaya-kumar-behera/) [![Email](https://img.shields.io/badge/Email-meetakshaya82%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:meetakshaya82@gmail.com)
+
 **Full Stack and Enterprise Commerce Architect** · Java · Angular · SAP Commerce · Agentic commerce
 
 I design and build commerce platforms: headless, multi-store and multi-country storefronts and back offices, SAP Commerce Cloud solutions, and the AI shopping agents that work on top of them, with the shopper always confirming what matters.
@@ -25,4 +27,6 @@ I design and build commerce platforms: headless, multi-store and multi-country s
 
 ## 🤝 Get in touch
 
-Open an issue on any of the projects above, or reach me through my [GitHub profile](https://github.com/AkshayaKumarBehera).
+- 💼 LinkedIn: [akshaya-kumar-behera](https://www.linkedin.com/in/akshaya-kumar-behera/)
+- 📧 Email: [meetakshaya82@gmail.com](mailto:meetakshaya82@gmail.com)
+- 🐙 GitHub: open an issue on any of the projects above
