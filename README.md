@@ -8,6 +8,8 @@
 
 I design distributed, cloud-native commerce platforms: headless storefronts, microservices and marketplaces that scale across stores and countries, integrated with 1P and 3P systems, and the AI shopping agents that work on top of them, with the shopper always confirming what matters.
 
+🔧 **Currently:** building an **Aftermarket Digital Commerce platform** on SAP Commerce Cloud, for spare parts, accessories and service, sold to dealers and customers.
+
 ## 🏗️ What I architect
 
 - **eCommerce and marketplaces:** B2C and B2B commerce, SAP Commerce Cloud (Hybris) and OCC, 1P and 3P marketplaces (Mirakl), third-party integration (ERP, CRM, PIM, payments)
