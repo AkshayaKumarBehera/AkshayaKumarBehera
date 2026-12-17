@@ -39,6 +39,13 @@ I design and build commerce platforms: headless, multi-store and multi-country s
 </picture>
 </p>
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=AkshayaKumarBehera&row=1&column=7&margin-w=8&no-frame=true&no-bg=true&theme=onedark">
+  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=AkshayaKumarBehera&row=1&column=7&margin-w=8&no-frame=true&no-bg=true&theme=flat">
+</picture>
+</p>
+
 ## 🛠️ Tech I work with
 
 - **Backend:** Java 21, Spring Boot, Spring Security, GraphQL, REST, Flyway, PostgreSQL
